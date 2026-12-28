@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	aerf.io/k8sutils v0.0.0-20261006191109-6caa534de23a
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/alecthomas/kong v1.17.0
 	github.com/crossplane/crossplane-runtime/v2 v2.5.1
 	github.com/crossplane/crossplane/apis/v2 v2.5.0
@@ -14,7 +14,7 @@ require (
 	github.com/google/go-cmp v0.7.0
 	github.com/hashicorp/go-cleanhttp v0.5.2
 	github.com/klauspost/compress v1.21.0
-	github.com/ollama/ollama v0.40.25
+	github.com/ollama/ollama v0.40.26
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
